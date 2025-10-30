@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple E-Commerce Product Listing</title>
+  <link rel="stylesheet" href="styles.css">
+  <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+</head>
+<body>
+
+  <header>
+    <h1>Shop Our Featured Products</h1>
+    <p>Simple and semantic product listings with clean styling.</p>
+  </header>
+
+  <main>
+    <section class="product-list">
+      <article class="product">
+        <img src="./headphone.png" alt="Wireless Headphones">
+        <div class="product-content">
+          <h2>Wireless Headphones</h2>
+          <p class="description">Experience crisp, clear sound with noise cancellation.</p>
+          <span class="price">$59.99</span><br>
+          <button>Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="product">
+        <img src="./smartwatch.jpg" alt="Smartwatch">
+        <div class="product-content">
+          <h2>Smartwatch</h2>
+          <p class="description">Track your fitness and receive notifications in <br>style.</p>
+          <span class="price">$79.99</span><br>
+          <button>Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="product" aria-disabled="true">
+        <img src="./bluetooth.jpg" alt="Bluetooth Speaker">
+        <div class="product-content">
+          <h2>Bluetooth Speaker</h2>
+          <p class="description">Portable, waterproof, and perfect for outdoor adventures.</p>
+          <span class="price">$39.99</span><br>
+          <button disabled>Sold Out</button>
+        </div>
+        <div class="sold-out" role="status" aria-label="This product is sold out">Sold Out</div>
+      </article>
+
+      <article class="product">
+        <img src="./mouse.jpg" alt="Gaming Mouse">
+        <div class="product-content">
+          <h2>Gaming Mouse</h2>
+          <p class="description">Precision design with RGB lighting and 7 programmable buttons.</p>
+          <span class="price">$29.99</span><br>
+          <button>Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="product">
+        <img src="./stand.jpg" alt="Laptop Stand">
+        <div class="product-content">
+          <h2>Laptop Stand</h2>
+          <p class="description">Adjustable aluminum stand to improve posture and cooling.</p>
+          <span class="price">$24.99</span><br>
+          <button>Add to Cart</button>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 SimpleStore. All rights reserved.</p>
+  </footer>
+</body>
+</html>
